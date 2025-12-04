@@ -1,0 +1,2 @@
+0000000000000000000000000000000000000000 ad8872339ab30b27d8b0f2413c27c61a1f90f5ce Lee <lee@example.com> 1764468628 +0800	commit (initial): Update server.py and UI styles
+ad8872339ab30b27d8b0f2413c27c61a1f90f5ce 373144868436d81a98b80cc917e1a7536c0b8a95 Lee <lee@example.com> 1764583567 +0800	commit: feat(ai): 添加AI聊天功能配置及实现

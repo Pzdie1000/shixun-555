@@ -1,0 +1,21 @@
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch main
+# Your branch is ahead of 'origin/main' by 1 commit.
+#   (use "git push" to publish your local commits)
+#
+# Changes to be committed:
+#	new file:   chat_history.db
+#	new file:   database.py
+#	modified:   index.html
+#	modified:   login.html
+#	new file:   news_crawler.py
+#	modified:   requirements.txt
+#	modified:   server.py
+#	new file:   test_user_management.py
+#	new file:   update_database.py
+#	new file:   user_management.py
+#	new file:   user_management_readme.md
+#
